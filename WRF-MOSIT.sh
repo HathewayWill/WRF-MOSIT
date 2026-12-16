@@ -3796,6 +3796,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$CMAQ_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -4604,6 +4615,17 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$CMAQ_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -5423,6 +5445,17 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$CMAQ_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -6346,6 +6379,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$aarch64" != "
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -7246,6 +7290,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$aarch64" = "1
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -8157,6 +8212,17 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -9085,6 +9151,17 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$SFIRE_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -10042,6 +10119,17 @@ if [ "$macos_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$MAC_CHIP" = "I
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -11015,6 +11103,17 @@ if [ "$macos_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$MAC_CHIP" = "A
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -17517,6 +17616,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ] && [ "$aa
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -18552,6 +18662,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ] && [ "$aa
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -19617,6 +19738,17 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -20562,6 +20694,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COU
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -21517,6 +21660,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COU
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -22545,6 +22699,17 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -23511,6 +23676,17 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -24419,6 +24595,17 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -25583,6 +25770,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ] && [ "$aarch64" !=
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -26755,6 +26953,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ] && [ "$aarch64" = 
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -27921,6 +28130,17 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRFCHEM_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -28881,6 +29101,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -29853,6 +30084,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -31018,6 +31260,17 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -32160,6 +32413,17 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRFCHEM_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -33272,6 +33536,17 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRFCHEM_PICK" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -34363,6 +34638,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ] && [ "$aarch64" != "1"
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -35424,6 +35710,17 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ] && [ "$aarch64" = "1" 
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -36497,6 +36794,17 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRF_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -37452,6 +37760,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRF_PICK" = 
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -38423,6 +38742,17 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRF_PICK" = 
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
 
@@ -39482,6 +39812,17 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
@@ -40545,6 +40886,19 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRF_PICK" = "1" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
+
+      
       
 
     fi
@@ -41558,6 +41912,17 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRF_PICK" ]; then
 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/modis_landuse_20class_15s.tar.bz2
       env -u LD_LIBRARY_PATH tar -xvf modis_landuse_20class_15s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/NUDAPT44_1km.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf NUDAPT44_1km.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_nlcd2011.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf urbfrac_nlcd2011.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/nlcd2011_imp_ll_9s.tar.bz2
+      env -u LD_LIBRARY_PATH tar -xvf nlcd2011_imp_ll_9s.tar.bz2 -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
+
+
       
 
     fi
