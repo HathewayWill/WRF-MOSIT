@@ -1276,7 +1276,7 @@ echo 'Checking available disk space...'
 # Cross-platform disk space check (Linux + macOS)
 
 HOME_DIR="${HOME}"
-REQUIRED_GB=300
+REQUIRED_GB=350
 if [ "${MOSIT_REUSE_LIBS:-0}" = 1 ] && [ "${MOSIT_REUSE_GEOG:-0}" = 1 ]; then
   # Reduce the startup free-space requirement only when BOTH scientific
   # libraries and geographical data are being reused.
