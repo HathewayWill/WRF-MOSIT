@@ -3759,8 +3759,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$CMAQ_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -4578,8 +4576,6 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$CMAQ_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -5408,8 +5404,6 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$CMAQ_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -6341,8 +6335,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$aarch64" != "
       env -u LD_LIBRARY_PATH tar -xvf gsl_gwd.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -7253,8 +7245,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$aarch64" = "1
       env -u LD_LIBRARY_PATH tar -xvf gsl_gwd.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -8174,8 +8164,6 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ]; then
       env -u LD_LIBRARY_PATH tar -xvf gsl_gwd.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -9114,8 +9102,6 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$SFIRE_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -10082,8 +10068,6 @@ if [ "$macos_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$MAC_CHIP" = "I
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -11066,8 +11050,6 @@ if [ "$macos_64bit_GNU" = "1" ] && [ "$SFIRE_PICK" = "1" ] && [ "$MAC_CHIP" = "A
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -17579,8 +17561,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ] && [ "$aa
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -18625,8 +18605,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ] && [ "$aa
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -19701,8 +19679,6 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -20657,8 +20633,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COU
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -21623,8 +21597,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COU
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -22662,8 +22634,6 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -23639,8 +23609,6 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -24558,8 +24526,6 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRFHYDRO_COUPLED_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -25732,8 +25698,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ] && [ "$aarch64" !=
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -26915,8 +26879,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ] && [ "$aarch64" = 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -28093,8 +28055,6 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRFCHEM_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -29063,8 +29023,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -30046,8 +30004,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -31223,8 +31179,6 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRFCHEM_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -32376,8 +32330,6 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRFCHEM_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -33499,8 +33451,6 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRFCHEM_PICK" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -34601,8 +34551,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ] && [ "$aarch64" != "1"
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -35673,8 +35621,6 @@ if [ "$Ubuntu_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ] && [ "$aarch64" = "1" 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -36757,8 +36703,6 @@ if [ "$Ubuntu_64bit_Intel" = "1" ] && [ "$WRF_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -37722,8 +37666,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRF_PICK" = 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -38704,8 +38646,6 @@ if [ "$SYSTEMOS" = "MacOS" ] && [ "$macos_64bit_GNU" = "1" ] && [ "$WRF_PICK" = 
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -39775,8 +39715,6 @@ if [ "$RHL_64bit_GNU" = "1" ] && [ "$WRF_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -40849,8 +40787,6 @@ if [ "$RHL_64bit_GNU" = "2" ] && [ "$WRF_PICK" = "1" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
@@ -41875,8 +41811,6 @@ if [ "$RHL_64bit_Intel" = "1" ] && [ "$WRF_PICK" ]; then
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/cglc_modis_lcz_global.tar.gz
       env -u LD_LIBRARY_PATH tar -xvf cglc_modis_lcz_global.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG     
       # 2020 Global Urban Canopy Parameters
-      wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/gloucp2020_30s.tar.gz
-      env -u LD_LIBRARY_PATH tar -xzf gloucp2020_30s.tar.gz -C "${WRF_FOLDER}"/GEOG/WPS_GEOG
 
       # 2020 Global Urban Surface Fraction
       wget -c https://www2.mmm.ucar.edu/wrf/src/wps_files/urbfrac_gaia2020_30s.tar.gz
